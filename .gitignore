@@ -1,0 +1,10 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Sensitive files 
+*.pem
+*.tfvars
