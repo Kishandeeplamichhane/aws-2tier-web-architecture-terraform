@@ -28,6 +28,10 @@ This project implements a **2-tier AWS architecture using Terraform (Infrastruct
 
 ---
 
+## Author
+
+**Kisan Deep Lamichhane**
+
 ### 🔐 Security Design:
 
 - Database is fully isolated from the public internet
