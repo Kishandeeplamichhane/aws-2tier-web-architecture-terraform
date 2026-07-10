@@ -28,13 +28,14 @@ This project implements a **2-tier AWS architecture using Terraform (Infrastruct
 
 ---
 
-## Author
-
-**Kisan Deep Lamichhane**
-
 ### 🔐 Security Design:
 
 - Database is fully isolated from the public internet
 - Only Bastion Host allows controlled access to private instances
 - Security Groups enforce strict inbound and outbound traffic rules
 - NAT Gateway enables secure outbound internet access for private subnet resources
+
+
+## Author
+
+**Kisan Deep Lamichhane**
